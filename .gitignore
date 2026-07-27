@@ -2,3 +2,4 @@ crash.mp4
 take.mp4
 .venv
 best_accident_model.pth
+accident_severity_model.pth
